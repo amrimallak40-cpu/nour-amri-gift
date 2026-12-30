@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A little gift for Nour</title>
+<style>
+:root{--pink:#f7a8c5;--deep:#09080d;--cream:#fff1f5}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 110%,#281522 0,#100d16 42%,#07070b 100%);color:var(--cream);font-family:Georgia,serif}
+main{width:min(92vw,620px);min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 18px;position:relative}
+.glow{position:absolute;width:300px;height:300px;border-radius:50%;background:#e85d9630;filter:blur(75px);top:22%;pointer-events:none}
+h1{font-size:clamp(2.5rem,10vw,5rem);font-weight:400;font-style:italic;letter-spacing:.02em;margin:0 0 14px;text-shadow:0 0 28px #f7a8c555}
+p{font-family:Arial,sans-serif;font-size:clamp(.9rem,3vw,1.05rem);letter-spacing:.08em;color:#e8cbd6;line-height:1.7;margin:0 0 28px}
+button{border:1px solid #e9a6bf;background:#f7a8c51a;color:#ffe7ef;padding:14px 25px;border-radius:999px;font-size:.95rem;letter-spacing:.08em;cursor:pointer;transition:.25s}
+button:hover{background:#f7a8c533;transform:translateY(-2px)}
+.gift{display:none;flex-direction:column;align-items:center;animation:appear 1s ease both}
+.gift.show{display:flex}
+.bouquet{width:min(85vw,390px);height:360px;overflow:visible;filter:drop-shadow(0 12px 25px #0008)}
+.flower{transform-box:fill-box;transform-origin:center;animation:bloom 1.2s ease-out both}
+.flower:nth-child(2){animation-delay:.15s}.flower:nth-child(3){animation-delay:.3s}.flower:nth-child(4){animation-delay:.45s}.flower:nth-child(5){animation-delay:.6s}
+.note{font-family:Arial,sans-serif;color:#f5c9d8;font-size:.95rem;letter-spacing:.04em;margin-top:5px}
+.butterfly{position:absolute;right:12%;top:20%;font-size:2rem;animation:float 4s ease-in-out infinite}
+.spark{position:absolute;color:#f6b5ce;opacity:.65;animation:float 5s ease-in-out infinite}
+.s1{left:12%;top:30%}.s2{right:15%;bottom:20%;animation-delay:1.4s}.s3{left:20%;bottom:18%;animation-delay:2s}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bloom{from{opacity:0;transform:scale(.2) rotate(-18deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-14px) rotate(8deg)}}
+</style>
+</head>
+<body>
+<main>
+<div class="glow"></div><span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span>
+<section id="intro">
+<h1>Nour Amri</h1>
+<p>A little something, made just for you.</p>
+<button id="open">Open your gift ♡</button>
+</section>
+<section class="gift" id="gift" aria-live="polite">
+<div class="butterfly">🦋</div>
+<svg class="bouquet" viewBox="0 0 400 360" role="img" aria-label="A pink bouquet of flowers">
+<defs>
+<linearGradient id="wrap" x1="0" x2="1"><stop stop-color="#b77a9a"/><stop offset="1" stop-color="#e7a9c0"/></linearGradient>
+<linearGradient id="stem" x1="0" x2="1"><stop stop-color="#42694d"/><stop offset="1" stop-color="#83a875"/></linearGradient>
+</defs>
+<!-- stems -->
+<g fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round">
+<path d="M195 300 Q170 210 112 95"/><path d="M200 300 Q205 190 200 78"/><path d="M205 300 Q245 190 290 100"/><path d="M195 300 Q145 220 160 145"/><path d="M205 300 Q255 230 250 145"/>
+</g>
+<!-- leaves -->
+<g fill="#648b68"><path d="M170 235 Q110 190 120 165 Q170 175 180 220Z"/><path d="M225 238 Q285 190 292 170 Q240 175 215 222Z"/><path d="M183 270 Q125 245 125 225 Q170 225 192 255Z"/></g>
+<!-- flower heads -->
+<g class="flower" transform="translate(112 92)">
+<g fill="#f5a9c5"><ellipse cy="-20" rx="13" ry="23"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(72)"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(144)"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(216)"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(288)"/></g><circle r="10" fill="#f6d48c"/>
+</g>
+<g class="flower" transform="translate(200 75)">
+<g fill="#ffd0df"><ellipse cy="-22" rx="14" ry="24"/><ellipse cy="-22" rx="14" ry="24" transform="rotate(60)"/><ellipse cy="-22" rx="14" ry="24" transform="rotate(120)"/><ellipse cy="-22" rx="14" ry="24" transform="rotate(180)"/><ellipse cy="-22" rx="14" ry="24" transform="rotate(240)"/><ellipse cy="-22" rx="14" ry="24" transform="rotate(300)"/></g><circle r="10" fill="#f6d48c"/>
+</g>
+<g class="flower" transform="translate(290 98)">
+<g fill="#e98fb2"><ellipse cy="-20" rx="13" ry="23"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(72)"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(144)"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(216)"/><ellipse cy="-20" rx="13" ry="23" transform="rotate(288)"/></g><circle r="10" fill="#f6d48c"/>
+</g>
+<g class="flower" transform="translate(160 143)">
+<g fill="#f8bfd2"><ellipse cy="-17" rx="11" ry="19"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(288)"/></g><circle r="8" fill="#f6d48c"/>
+</g>
+<g class="flower" transform="translate(250 143)">
+<g fill="#f4a6c3"><ellipse cy="-17" rx="11" ry="19"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(72)"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(144)"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(216)"/><ellipse cy="-17" rx="11" ry="19" transform="rotate(288)"/></g><circle r="8" fill="#f6d48c"/>
+</g>
+<!-- bouquet paper -->
+<path d="M120 205 Q200 235 280 205 L245 345 Q200 365 155 345Z" fill="url(#wrap)" opacity=".95"/>
+<path d="M120 205 Q200 260 280 205" fill="none" stroke="#f8d4e1" stroke-width="4"/>
+<path d="M183 294 Q200 280 217 294 Q200 316 183 294Z" fill="#f8d4e1"/>
+</svg>
+<div class="note">A bouquet of happiness, just for you ♡</div>
+</section>
+</main>
+<script>
+document.getElementById('open').addEventListener('click',()=>{
+ document.getElementById('intro').style.display='none';
+ document.getElementById('gift').classList.add('show');
+});
+</script>
+</body>
+</html>
